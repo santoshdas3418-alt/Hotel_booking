@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Grand Palace Hotel</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navigation -->
+<br><nav>
+    <a href="#">Home</a>
+    <a href="#booking">Booking</a>
+    <a href="#about">About</a>
+    <a href="#benefits">Benefits</a>
+</nav></br>
+
+<!-- Slider Section -->
+<section class="slider">
+    <div class="slide active">
+        <img src="hotel1.png">
+        <div class="slide-text">
+            <h1>Welcome to Grand Palace</h1>
+            <p>Luxury & Comfort Combined</p>
+        </div>
+    </div>
+
+    <div class="slide">
+        <img src="hotel2.png">
+        <div class="slide-text">
+            <h1>Relax in Premium Rooms</h1>
+            <p>World Class Hospitality</p>
+        </div>
+    </div>
+
+    <div class="slide">
+        <img src="hotel3.png">
+        <div class="slide-text">
+            <h1>Book Your Dream Vacation</h1>
+            <p>Enjoy Every Moment</p>
+        </div>
+    </div>
+
+    <button class="prev" onclick="changeSlide(-1)">❮</button>
+    <button class="next" onclick="changeSlide(1)">❯</button>
+</section>
+
+<!-- Booking Section -->
+<section id="booking" class="booking">
+    <h2>Book Your Stay</h2>
+    <input type="text" placeholder="Full Name" required>
+    <input type="tel" placeholder="Contact Number" required>
+    <input type="number" placeholder="Age" required>
+    <select required>
+        <option>Male</option>
+        <option>Female</option>
+        <option>Other</option>
+    </select>
+    <label>Check-in Date</label>
+    <input type="date" id="checkin" required>
+    <label>Check-out Date</label>
+    <input type="date" id="checkout" required>
+    <label>ID Proof</label>
+    <input type="file" required>
+    <input type="number" placeholder="No. of Members" min="1" required>
+    <select required>
+        <option value="">Select Room Type</option>
+        <option>Non-AC – ₹1500/night</option>
+        <option>AC – ₹2500/night</option>
+        <option>Premium – ₹3500/night</option>
+        <option>Luxury – ₹5000/night</option>
+    </select>
+    <input type="number" placeholder="No. of Rooms" min="1" required>
+    <textarea placeholder="Your Message" rows="4"></textarea>
+    <button type="submit" id="bookBtn">Book Now</button>
+</section>
+
+<!-- About Section -->
+<section id="about" class="about">
+    <h2>About Our Hotel</h2>
+    <p>
+        Grand Palace Hotel offers luxurious accommodation with modern facilities.
+        Located in the city center with fine dining, swimming pool,
+        spa services, and 24/7 room service.
+    </p>
+</section>
+
+<!-- Benefits Section -->
+<section id="benefits" class="benefits">
+    <h2>Why Choose Us</h2>
+
+    <div class="benefit-box">
+        <h3>Free Wi-Fi</h3>
+        <p>High-speed internet access in all areas.</p>
+    </div>
+
+    <div class="benefit-box">
+        <h3>24/7 Support</h3>
+        <p>Our team is always ready to assist you.</p>
+    </div>
+
+    <div class="benefit-box">
+        <h3>Luxury Rooms</h3>
+        <p>Spacious and beautifully designed rooms.</p>
+    </div>
+
+    <div class="benefit-box">
+        <h3>Best Location</h3>
+        <p>Close to major attractions and business centers.</p>
+    </div>
+</section>
+
+<section class="contact-section">
+
+        <div class="contact-info">
+            <h3>Your HOTEL</h3>
+            <p>📞 8456992892</p>
+            <p>✉️ yourhotelroom@gmail.com</p>
+        </div>
+
+    
+        <div class="contact-form" id="contact">
+            <form>
+                <input type="text" placeholder="Your Name" required>
+                <input type="tel" placeholder="Contact Number" required>
+                <textarea placeholder="Your Message" rows="4"></textarea>
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+
+    </section>
+
+<footer>
+    © 2026 Grand Palace Hotel | All Rights Reserved
+</footer>
+
+<!-- Link JS -->
+<script src="script.js"></script>
+
+</body>
+</html>

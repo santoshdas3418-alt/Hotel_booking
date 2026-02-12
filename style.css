@@ -1,0 +1,306 @@
+/* new css */
+/* ====== GENERAL RESET ====== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #f4f6f9;
+    color: #333;
+}
+
+/* ====== NAVIGATION ====== */
+nav {
+    background: #111;
+    padding: 15px 0;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #c59d5f;
+}
+
+/* ====== SLIDER ====== */
+.slider {
+    position: relative;
+    height: 90vh;
+    overflow: hidden;
+}
+
+.slide {
+    display: none;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+.slide.active {
+    display: block;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(60%);
+}
+
+.slide-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+}
+
+.slide-text h1 {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.slide-text p {
+    font-size: 20px;
+}
+
+/* Slider Buttons */
+.prev, .next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.5);
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    cursor: pointer;
+    font-size: 22px;
+}
+
+.prev { left: 20px; }
+.next { right: 20px; }
+
+.prev:hover, .next:hover {
+    background: #c59d5f;
+}
+
+/* ====== BOOKING SECTION ====== */
+.booking {
+    width: 90%;
+    max-width: 800px;
+    margin: 60px auto;
+    padding: 40px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.booking h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 28px;
+    color: #222;
+}
+
+.booking input,
+.booking select,
+.booking textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.booking input:focus,
+.booking select:focus,
+.booking textarea:focus {
+    border-color: #c59d5f;
+    box-shadow: 0 0 8px rgba(197,157,95,0.4);
+    outline: none;
+}
+
+.booking label {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.booking button {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(45deg, #c59d5f, #a67c42);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.booking button:hover {
+    background: linear-gradient(45deg, #a67c42, #8c6530);
+    transform: translateY(-2px);
+}
+
+/* ====== ABOUT SECTION ====== */
+.about {
+    padding: 60px 20px;
+    text-align: center;
+    background: #ffffff;
+}
+
+.about h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.about p {
+    max-width: 700px;
+    margin: auto;
+    font-size: 16px;
+    line-height: 1.7;
+    color: #555;
+}
+
+/* ====== BENEFITS SECTION ====== */
+.benefits {
+    padding: 60px 20px;
+    text-align: center;
+    background: #f9f9f9;
+}
+
+.benefits h2 {
+    font-size: 30px;
+    margin-bottom: 40px;
+}
+
+.benefit-box {
+    display: inline-block;
+    width: 250px;
+    margin: 15px;
+    padding: 25px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.benefit-box:hover {
+    transform: translateY(-8px);
+}
+
+.benefit-box h3 {
+    margin-bottom: 10px;
+    color: #c59d5f;
+}
+
+/* === Contact === */
+.contact-section {
+    width: 90%;
+    margin: auto;
+    margin: 60px auto;
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+
+.contact-info {
+    flex: 1;
+}
+
+.contact-info h3 {
+    font-size: 26px;
+    margin-bottom: 15px;
+    color: #caa75c;
+}
+
+.contact-info p {
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+
+.contact-form {
+    flex: 1;
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 10px;
+    font-size: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #caa75c;
+}
+
+
+.contact-form button {
+    width: 120px;
+    padding: 10px;
+    border: none;
+    background: #111;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: background 0.3s ease;
+}
+
+.contact-form button:hover {
+    background: #caa75c;
+    color: #000;
+}
+
+/* ====== FOOTER ====== */
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
+
+/* ====== RESPONSIVE ====== */
+@media (max-width: 768px) {
+    .slide-text h1 {
+        font-size: 28px;
+    }
+
+    .slide-text p {
+        font-size: 16px;
+    }
+
+    .benefit-box {
+        width: 90%;
+    }
+}
